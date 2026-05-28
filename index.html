@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ian | Portafolio Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <header class="navbar">
+        <div class="logo">Ian.dev</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <!-- Sección de Presentación (Hero) -->
+        <section id="inicio" class="hero">
+            <h1>Hola, soy Ian</h1>
+            <p>Futuro Ingeniero en Software y Desarrollador Web.</p>
+            <a href="#proyectos" class="btn">Ver mi trabajo</a>
+        </section>
+
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi" class="about">
+            <h2>Sobre mí</h2>
+            <p>Me apasiona la tecnología y construir soluciones creativas para la web. Constantemente aprendiendo y mejorando mis habilidades en HTML, CSS, JavaScript y Python.</p>
+        </section>
+
+        <!-- Sección de Proyectos (Usando CSS Grid) -->
+        <section id="proyectos" class="projects-section">
+            <h2>Mis Proyectos</h2>
+            <div class="grid-container">
+                
+                <!-- Tarjeta de Proyecto 1 -->
+                <article class="card">
+                    <div class="card-img">Imagen aquí</div>
+                    <h3>E-commerce de Jugos Naturales</h3>
+                    <p>Diseño y desarrollo del sitio web para un negocio local, enfocado en el branding y una interfaz amigable.</p>
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta de Proyecto 2 -->
+                <article class="card">
+                    <div class="card-img">Imagen aquí</div>
+                    <h3>Sistema de Gestión - COMPU ME GATRON</h3>
+                    <p>Herramienta interna desarrollada durante mis prácticas profesionales (160 horas) para optimizar procesos.</p>
+                    <div class="tech-tags">
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="contact">
+            <h2>¿Trabajamos juntos?</h2>
+            <p>Estoy disponible para nuevos retos y proyectos.</p>
+            <a href="mailto:tu-correo@email.com" class="btn">Contáctame</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Ian. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
